@@ -1,5 +1,5 @@
 # 1차 회의 02/01 - 18:00
-## * [1차 회의자료](https://probable-potential-af8.notion.site/PM-1-02-01-18-00-1473c244037c4a09b0742651be7dcee2?pvs=4)
+## [1차 회의자료](https://probable-potential-af8.notion.site/PM-1-02-01-18-00-1473c244037c4a09b0742651be7dcee2?pvs=4)
 > 내용 요약
   1. 자기소개
   2. 프로젝트 주제("회고") 개념 확인 후 기획 내용 파악
@@ -10,7 +10,7 @@
 ***
 
 # 2차 회의 02/04 - 20:00
-## * [2차 회의자료](https://probable-potential-af8.notion.site/PM-2-02-04-20-00-459251da7de24cf3969182d986df737b?pvs=4)
+## [2차 회의자료](https://probable-potential-af8.notion.site/PM-2-02-04-20-00-459251da7de24cf3969182d986df737b?pvs=4)
 > 내용 요약
   1. 각 팀의 리더분들에게 분야별 소통 현황 공유받기
   2. 회의 날짜 지정
