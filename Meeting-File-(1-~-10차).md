@@ -38,32 +38,23 @@
 ## 4차 회의 02/13 14:00
 ### [4차 회의자료](https://probable-potential-af8.notion.site/PM-4-02-13-14-00-9453804cf9474f0198ad2f6c2e8a092c?pvs=4)
 > 내용 요약
-  1. <br>
-    * dd
-  2. <br>
-    * 
-  3. <br>
-    * 
-  4. <br>
-    * 
-  5. <br>
-    * 
+  1. 
+  1. 
+  1. 
 
 *** 
 
 ## 5차 회의 02/16 15:00
 ### [5차 회의자료](https://probable-potential-af8.notion.site/PM-5-02-16-15-00-0847a158ad2b46f5851124ff1c58680e?pvs=4)
 > 내용 요약
-  1. 
-    * 
-  2. 
-    * 
-  3. 
-    * 
-  4. 
-    * 
-  5. 
-    * 
 
-*** 
+
+***
+
+## 6차 회의 02/16 15:00
+### [6차 회의자료](https://probable-potential-af8.notion.site/PM-5-02-16-15-00-0847a158ad2b46f5851124ff1c58680e?pvs=4)
+> 내용 요약
+
+
+
 
